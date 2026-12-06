@@ -1,0 +1,116 @@
+{
+ "button/filled": {
+  "type": "button",
+  "text": "Save changes"
+ },
+ "button/tonal": {
+  "type": "button",
+  "text": "Add to playlist",
+  "variant": "tonal"
+ },
+ "button/outlined": {
+  "type": "button",
+  "text": "Cancel",
+  "variant": "outlined"
+ },
+ "button/text": {
+  "type": "button",
+  "text": "Learn more",
+  "variant": "text"
+ },
+ "button/elevated": {
+  "type": "button",
+  "text": "Load more",
+  "variant": "elevated"
+ },
+ "button/icon": {
+  "type": "button",
+  "text": "Send",
+  "icon": "send"
+ },
+ "button/loading": {
+  "type": "button",
+  "text": "Signing in…",
+  "loading": true,
+  "enabled": false
+ },
+ "fab/regular": {
+  "type": "fab",
+  "icon": "add"
+ },
+ "fab/sizes": {
+  "type": "row",
+  "gap": 16,
+  "crossAlign": "center",
+  "children": [
+   {
+    "type": "fab",
+    "icon": "add",
+    "size": "small"
+   },
+   {
+    "type": "fab",
+    "icon": "add",
+    "size": "regular"
+   },
+   {
+    "type": "fab",
+    "icon": "add",
+    "size": "large"
+   }
+  ]
+ },
+ "fab/extended": {
+  "type": "fab",
+  "icon": "edit",
+  "text": "Compose"
+ },
+ "icon-button/standard": {
+  "type": "row",
+  "gap": 8,
+  "children": [
+   {
+    "type": "icon_button",
+    "icon": "settings"
+   },
+   {
+    "type": "icon_button",
+    "variant": "filled",
+    "icon": "edit"
+   }
+  ]
+ },
+ "icon-button/toggle": {
+  "type": "icon_button",
+  "state": {
+   "liked": true
+  },
+  "selected": {
+   "if": "liked",
+   "then": true,
+   "else": false
+  },
+  "icon": {
+   "if": "liked",
+   "then": "favorite",
+   "else": "favorite_border"
+  },
+  "tint": {
+   "if": "liked",
+   "then": "primary",
+   "else": "onSurfaceVariant"
+  },
+  "onTap": {
+   "toggle": "liked"
+  }
+ },
+ "segmented-button/single": {
+  "type": "segmented",
+  "segments": [
+   "Day",
+   "Week",
+   "Month"
+  ],
+  "selected": "Week"
+ }
+}

@@ -1,0 +1,36 @@
+title = "Performance and quality"
+icon = "speed"
+order = 40
+summary = "Measure speed and memory, shrink the app and catch problems before users do"
+
+[[items]]
+id = "profiler"
+title = "Android Studio Profiler"
+what = "Records what the app does over time: CPU and method traces, system traces with frame timing, memory allocations and heap dumps, and energy use."
+when = ["Scrolling stutters or a screen opens slowly.", "Memory keeps growing (a leak) or the app gets killed in the background."]
+how = ["Open View › Tool Windows › Profiler and pick a task, such as Capture System Activities or Track Memory Consumption.", "Profile a release-like (profileable) build: debug builds are much slower.", "Record while you repeat the slow action, then look for long frames or the biggest allocations."]
+docs = "https://developer.android.com/studio/profile"
+
+[[items]]
+id = "baseline-profiles"
+title = "Baseline Profiles"
+what = "A list of the app's important code paths that ships with the app, so Android compiles them ahead of time and startup and first scrolls run faster."
+when = ["Before releasing: they commonly make startup and first interactions noticeably faster.", "When the first launch after install is slower than later ones."]
+how = ["Add a Baseline Profile generator module with the New Module wizard.", "Write a test that walks through startup and key journeys, and run the generate task.", "Check the gain with a Macrobenchmark test."]
+docs = "https://developer.android.com/topic/performance/baselineprofiles/overview"
+
+[[items]]
+id = "lint"
+title = "Lint and Inspect Code"
+what = "Static checks for Android and Kotlin problems: missing permissions, API level errors, accessibility, performance and Compose mistakes, with quick fixes."
+when = ["Before every release or pull request.", "When a warning appears in the editor and you want the full list for the project."]
+how = ["Run Code › Inspect Code for the whole project, or ./gradlew lint on the command line.", "Press Alt+Enter (⌥↩ on Mac) on a highlighted problem to see the fix.", "Tune checks in lint.xml or with the lint {} block in Gradle."]
+docs = "https://developer.android.com/studio/write/lint"
+
+[[items]]
+id = "apk-analyzer"
+title = "APK Analyzer"
+what = "Opens an APK or App Bundle and shows what takes space: code, resources, native libraries, and the merged manifest and DEX files."
+when = ["The app got bigger and you want to know why.", "Checking that R8 removed unused code and that resources are shrunk."]
+how = ["Build › Analyze APK, then pick a file (or drag one into the editor).", "Compare two builds with Compare with previous APK."]
+docs = "https://developer.android.com/studio/debug/apk-analyzer"

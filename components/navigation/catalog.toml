@@ -1,0 +1,109 @@
+id = "navigation"
+title = "Navigation"
+icon = "navigation"
+order = 80
+summary = "Top app bars, navigation bar, rail, drawer and tabs."
+
+[[components]]
+id = "top-app-bar"
+title = "Top app bar"
+summary = "Title and actions at the top of a screen"
+purpose = "A top app bar shows the screen title, a navigation icon (back or menu) and a few actions. Larger variants collapse to a small bar as the content scrolls."
+when = [
+  "Small bar for most screens: title, back arrow and one or two actions.",
+  "Center-aligned for top-level screens with a single action on each side.",
+  "Medium or large bar for long lists, with a scroll behavior so the bar collapses while scrolling.",
+  "Put the less common actions in an overflow menu behind a More icon.",
+]
+avoid = [
+  "More than three actions in the bar: move the rest into an overflow menu.",
+  "Long titles: they are truncated, so keep them to a few words.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/app-bars"
+file = "Navigation.kt"
+variants = [
+  { id = "small", title = "Small", function = "SmallTopAppBarSample", note = "Title only; the default for most screens." },
+  { id = "center-aligned", title = "Center-aligned", function = "CenterAlignedTopAppBarSample", note = "Centered title for top-level screens." },
+  { id = "actions", title = "With icons", function = "TopAppBarActionsSample", note = "Back arrow, share and overflow actions." },
+  { id = "medium", title = "Medium", function = "MediumTopAppBarSample", note = "Collapses to a small bar when the list scrolls." },
+  { id = "large", title = "Large", function = "LargeTopAppBarSample", note = "Tallest title; same scroll behavior as medium." },
+]
+
+[[components]]
+id = "navigation-bar"
+title = "Navigation bar"
+summary = "Switch between top-level destinations"
+purpose = "A navigation bar sits at the bottom of a phone screen and lets people jump between three to five top-level destinations. Items can carry badges for unread counts."
+when = [
+  "Three to five destinations of equal importance (Home, Search, Inbox).",
+  "A badge on an item when something new is waiting there.",
+]
+avoid = [
+  "More than five destinations: use a navigation drawer.",
+  "Actions that are not destinations: use buttons or a FAB.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/navigation-bar"
+file = "Navigation.kt"
+variants = [
+  { id = "badges", title = "With badge", function = "BadgedNavigationBarSample", note = "Wrap the icon in BadgedBox to show a count." },
+]
+
+[[components]]
+id = "navigation-rail"
+title = "Navigation rail"
+summary = "Side navigation for tablets and foldables"
+purpose = "A navigation rail is a slim vertical bar of destinations along the start edge of the screen, used where there is room beside the content."
+when = [
+  "Tablets, foldables and landscape windows with three to seven destinations.",
+  "Switch from a navigation bar to a rail when the window gets wider.",
+]
+avoid = [
+  "Phones in portrait: a navigation bar is easier to reach.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/navigation-rail"
+file = "Navigation.kt"
+variants = [
+  { id = "rail", title = "Rail", function = "NavigationRailSample", note = "Icons with labels in a vertical strip." },
+]
+
+[[components]]
+id = "tabs"
+title = "Tabs"
+summary = "Switch between sibling views"
+purpose = "Tabs organise related content at the same level and let people switch between it without leaving the screen. Primary tabs control the main content area; secondary tabs refine it."
+when = [
+  "Primary tabs under the top app bar for the main sections of a screen.",
+  "Secondary tabs inside a section for a finer split (Overview, Specs, Reviews).",
+  "Scrollable tabs when there are more than about four labels.",
+]
+avoid = [
+  "Tabs that change the app's top-level destination: use a navigation bar.",
+  "Nesting tabs inside tabs.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/tabs"
+file = "Navigation.kt"
+variants = [
+  { id = "primary", title = "Primary", function = "PrimaryTabsSample", note = "Underline indicator; fixed tabs share the width." },
+  { id = "secondary", title = "Secondary", function = "SecondaryTabsSample", note = "Lighter style for a second level of tabs." },
+  { id = "scrollable", title = "Scrollable", function = "ScrollableTabsSample", note = "Tabs size to their label and the row scrolls." },
+]
+
+[[components]]
+id = "navigation-drawer"
+title = "Navigation drawer"
+summary = "A full list of destinations"
+purpose = "A navigation drawer lists many destinations with icons and labels. On phones it slides in as a modal sheet; on large screens it can stay permanently on screen."
+when = [
+  "More than five destinations, or destinations of different importance.",
+  "Permanent drawer on large screens, where it is always visible beside the content.",
+  "ModalNavigationDrawer on phones, opened from a menu icon.",
+]
+avoid = [
+  "Three to five destinations: a navigation bar is faster to use.",
+  "Hiding the main destinations of a small app behind a drawer.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/drawer"
+file = "Navigation.kt"
+variants = [
+  { id = "permanent", title = "Permanent", function = "PermanentDrawerSample", note = "The same sheet content is used inside a modal drawer." },
+]

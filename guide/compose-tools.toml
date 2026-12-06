@@ -1,0 +1,36 @@
+title = "Compose tools"
+icon = "visibility"
+order = 10
+summary = "See, run and tune composables without running the whole app"
+
+[[items]]
+id = "preview"
+title = "Compose Preview"
+what = "The Design (or Split) view of a Kotlin file draws every function marked @Preview, right next to the code. It reruns when you build, so you check a screen in seconds instead of launching the app."
+when = ["Building or restyling one component or screen.", "Checking several states at once: light and dark, font scales, screen sizes, long text."]
+how = ["Add @Preview(showBackground = true) above a no-argument @Composable that calls your component.", "Open Split view with the buttons at the top right of the editor.", "Stack annotations (or use @PreviewLightDark, @PreviewFontScale, @PreviewScreenSizes) to see every variant side by side.", "Feed fake data with @PreviewParameter instead of hard-coding it in the component."]
+docs = "https://developer.android.com/develop/ui/compose/tooling/previews"
+
+[[items]]
+id = "interactive"
+title = "Interactive mode"
+what = "Runs one preview live inside Android Studio: you can tap, type and scroll it, and its state and animations work, without installing anything."
+when = ["Trying clicks, toggles and text input on a single component.", "Checking an animation's feel before wiring it into a screen."]
+how = ["Hover a preview and click the Start Interactive Mode button.", "Use the preview like a phone; stop it when you're done (only one runs at a time)."]
+docs = "https://developer.android.com/develop/ui/compose/tooling/previews#preview-interactive"
+
+[[items]]
+id = "live-edit"
+title = "Live Edit"
+what = "Pushes changes to composable code to the running app on a device or emulator as you type, keeping you on the same screen."
+when = ["Fine-tuning paddings, colours and text on a real screen with real data.", "Iterating on a screen that's deep inside the app and slow to reach."]
+how = ["Run the app on a device or emulator with API 30 or higher.", "Edit a composable's body: the app updates after a moment.", "Changes to signatures, classes or non-Compose code need a normal re-run."]
+docs = "https://developer.android.com/develop/ui/compose/tooling/iterative-development"
+
+[[items]]
+id = "animation-preview"
+title = "Animation Preview"
+what = "A timeline for the animations in a preview (transitions, animate*AsState, AnimatedVisibility): play, pause, scrub frame by frame and set start and end states."
+when = ["Debugging an animation that jumps, overshoots or ends in the wrong state.", "Comparing timing of several animations that run together."]
+how = ["Hover a preview that animates and click Start Animation Preview.", "Pick the states to animate between, then scrub or play the timeline."]
+docs = "https://developer.android.com/develop/ui/compose/tooling/animation-preview"

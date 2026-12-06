@@ -1,0 +1,60 @@
+{
+ "alert-dialog/basic": {
+  "type": "dialog",
+  "title": "Discard draft?",
+  "text": "Your draft will be deleted and can't be recovered.",
+  "confirm": "Discard",
+  "dismiss": "Keep editing"
+ },
+ "alert-dialog/icon": {
+  "type": "dialog",
+  "icon": "wifi",
+  "title": "Turn on Wi-Fi?",
+  "text": "Wi-Fi is off. Turn it on to download over a home network.",
+  "confirm": "Turn on",
+  "dismiss": "Not now"
+ },
+ "alert-dialog/destructive": {
+  "type": "dialog",
+  "icon": "delete",
+  "title": "Delete 12 photos?",
+  "destructive": true,
+  "text": "They will be removed from all your devices. This can't be undone.",
+  "confirm": "Delete",
+  "dismiss": "Cancel"
+ },
+ "custom-dialog/form": {
+  "type": "dialog",
+  "state": {
+   "name": "Weekend trip"
+  },
+  "title": "New playlist",
+  "confirm": "Create",
+  "dismiss": "Cancel",
+  "confirmEnabledIf": "name",
+  "content": {
+   "type": "text_field",
+   "variant": "outlined",
+   "label": "Playlist name",
+   "bind": "name",
+   "fill": true
+  }
+ },
+ "date-picker/dialog": {
+  "type": "date_picker",
+  "date": "2026-03-14",
+  "width": 360
+ },
+ "date-picker/inline": {
+  "type": "date_picker",
+  "variant": "inline",
+  "date": "2026-03-14",
+  "width": 320
+ },
+ "time-picker/dialog": {
+  "type": "time_picker",
+  "hour": 9,
+  "minute": 30,
+  "width": 328
+ }
+}

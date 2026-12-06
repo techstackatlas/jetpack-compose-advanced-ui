@@ -1,0 +1,188 @@
+{
+ "top-app-bar/small": {
+  "type": "scaffold",
+  "fill": true,
+  "height": 200,
+  "topBar": {
+   "type": "top_app_bar",
+   "title": "Inbox"
+  },
+  "body": {
+   "type": "text",
+   "text": "12 unread messages",
+   "padding": 16
+  }
+ },
+ "top-app-bar/center-aligned": {
+  "type": "scaffold",
+  "fill": true,
+  "height": 200,
+  "topBar": {
+   "type": "top_app_bar",
+   "variant": "center",
+   "title": "Discover"
+  },
+  "body": {
+   "type": "text",
+   "text": "Picked for you today",
+   "padding": 16
+  }
+ },
+ "top-app-bar/actions": {
+  "type": "scaffold",
+  "fill": true,
+  "height": 200,
+  "topBar": {
+   "type": "top_app_bar",
+   "title": "Trip to Lisbon",
+   "nav": "arrow_back",
+   "actions": [
+    "share",
+    "more_vert"
+   ]
+  },
+  "body": {
+   "type": "text",
+   "text": "5 days, 3 places to see",
+   "padding": 16
+  }
+ },
+ "navigation-bar/badges": {
+  "type": "column",
+  "fill": true,
+  "height": 200,
+  "crossAlign": "stretch",
+  "children": [
+   {
+    "type": "spacer",
+    "flex": 1
+   },
+   {
+    "type": "navigation_bar",
+    "items": [
+     {
+      "icon": "home",
+      "label": "Home"
+     },
+     {
+      "icon": "inbox",
+      "label": "Inbox",
+      "badge": "3"
+     },
+     {
+      "icon": "person",
+      "label": "Profile"
+     }
+    ]
+   }
+  ]
+ },
+ "navigation-rail/rail": {
+  "type": "navigation_rail",
+  "height": 320,
+  "items": [
+   {
+    "icon": "home",
+    "label": "Home"
+   },
+   {
+    "icon": "search",
+    "label": "Search"
+   },
+   {
+    "icon": "favorite",
+    "label": "Saved"
+   },
+   {
+    "icon": "settings",
+    "label": "Settings"
+   }
+  ]
+ },
+ "tabs/primary": {
+  "type": "column",
+  "state": {
+   "tab": "Photos"
+  },
+  "fill": true,
+  "crossAlign": "stretch",
+  "children": [
+   {
+    "type": "tabs",
+    "tabs": [
+     "Photos",
+     "Albums",
+     "Shared"
+    ],
+    "bind": "tab"
+   },
+   {
+    "type": "text",
+    "text": "Showing {tab|lower}",
+    "padding": 16
+   }
+  ]
+ },
+ "tabs/secondary": {
+  "type": "column",
+  "state": {
+   "tab": "Overview"
+  },
+  "fill": true,
+  "crossAlign": "stretch",
+  "children": [
+   {
+    "type": "tabs",
+    "variant": "secondary",
+    "tabs": [
+     "Overview",
+     "Specs",
+     "Reviews"
+    ],
+    "bind": "tab"
+   },
+   {
+    "type": "text",
+    "text": "Showing {tab|lower}",
+    "padding": 16
+   }
+  ]
+ },
+ "tabs/scrollable": {
+  "type": "tabs",
+  "scrollable": true,
+  "tabs": [
+   "Trending",
+   "Music",
+   "Gaming",
+   "News",
+   "Sports",
+   "Learning",
+   "Fashion"
+  ]
+ },
+ "navigation-drawer/permanent": {
+  "type": "navigation_drawer",
+  "width": 240,
+  "height": 320,
+  "title": "Mail",
+  "items": [
+   {
+    "icon": "inbox",
+    "label": "Inbox"
+   },
+   {
+    "icon": "star",
+    "label": "Starred"
+   },
+   {
+    "icon": "send",
+    "label": "Sent"
+   },
+   {
+    "icon": "settings",
+    "label": "Settings"
+   }
+  ]
+ }
+}

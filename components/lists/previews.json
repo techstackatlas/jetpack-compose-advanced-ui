@@ -1,0 +1,314 @@
+{
+ "list-item/one-line": {
+  "type": "list_item",
+  "headline": "Documents",
+  "leading": "folder",
+  "trailingText": "24 files"
+ },
+ "list-item/two-line": {
+  "type": "list_item",
+  "headline": "Maria Lopez",
+  "supporting": "Last seen today at 09:41",
+  "trailing": "more_vert",
+  "leading": {
+   "type": "icon",
+   "icon": "person",
+   "tint": "onPrimaryContainer",
+   "color": "primaryContainer",
+   "shape": "circle",
+   "padding": 8
+  }
+ },
+ "list-item/three-line": {
+  "type": "list_item",
+  "overline": "Inbox",
+  "headline": "Your order has shipped",
+  "leading": "photo",
+  "trailingText": "10:24",
+  "supporting": "Track the parcel with the number in this email. Delivery is expected on Friday."
+ },
+ "list-item/switch": {
+  "type": "list_item",
+  "state": {
+   "wifi": true
+  },
+  "headline": "Wi-Fi",
+  "supporting": "Connected to HomeNetwork",
+  "leading": "wifi",
+  "trailing": {
+   "type": "switch",
+   "bind": "wifi"
+  },
+  "onTap": {
+   "toggle": "wifi"
+  }
+ },
+ "lazy-column/selection": {
+  "type": "column",
+  "state": {
+   "budget": false,
+   "notes": true,
+   "photo": false,
+   "report": false
+  },
+  "fill": true,
+  "crossAlign": "stretch",
+  "children": [
+   {
+    "type": "list_item",
+    "headline": "Budget.xlsx",
+    "leading": {
+     "type": "checkbox",
+     "bind": "budget"
+    },
+    "onTap": {
+     "toggle": "budget"
+    },
+    "color": {
+     "if": "budget",
+     "then": "secondaryContainer",
+     "else": "surface"
+    }
+   },
+   {
+    "type": "divider"
+   },
+   {
+    "type": "list_item",
+    "headline": "Notes.txt",
+    "leading": {
+     "type": "checkbox",
+     "bind": "notes"
+    },
+    "onTap": {
+     "toggle": "notes"
+    },
+    "color": {
+     "if": "notes",
+     "then": "secondaryContainer",
+     "else": "surface"
+    }
+   },
+   {
+    "type": "divider"
+   },
+   {
+    "type": "list_item",
+    "headline": "Photo.jpg",
+    "leading": {
+     "type": "checkbox",
+     "bind": "photo"
+    },
+    "onTap": {
+     "toggle": "photo"
+    },
+    "color": {
+     "if": "photo",
+     "then": "secondaryContainer",
+     "else": "surface"
+    }
+   },
+   {
+    "type": "divider"
+   },
+   {
+    "type": "list_item",
+    "headline": "Report.pdf",
+    "leading": {
+     "type": "checkbox",
+     "bind": "report"
+    },
+    "onTap": {
+     "toggle": "report"
+    },
+    "color": {
+     "if": "report",
+     "then": "secondaryContainer",
+     "else": "surface"
+    }
+   }
+  ]
+ },
+ "lazy-grid-row/grid": {
+  "type": "grid",
+  "columns": 3,
+  "fill": true,
+  "height": 220,
+  "contentPadding": 12,
+  "gap": 8,
+  "itemHeight": 96,
+  "children": [
+   {
+    "type": "box",
+    "color": "tertiaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Beach",
+      "textColor": "onTertiaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "tertiaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "City",
+      "textColor": "onTertiaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "tertiaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Family",
+      "textColor": "onTertiaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "tertiaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Hiking",
+      "textColor": "onTertiaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "tertiaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Food",
+      "textColor": "onTertiaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "tertiaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Pets",
+      "textColor": "onTertiaryContainer"
+     }
+    ]
+   }
+  ]
+ },
+ "lazy-grid-row/carousel": {
+  "type": "row",
+  "scroll": true,
+  "contentPadding": 16,
+  "gap": 12,
+  "children": [
+   {
+    "type": "card",
+    "width": 140,
+    "height": 100,
+    "child": {
+     "type": "box",
+     "padding": 12,
+     "contentAlign": "bottomStart",
+     "children": [
+      {
+       "type": "text",
+       "text": "Rome",
+       "style": "titleMedium"
+      }
+     ]
+    }
+   },
+   {
+    "type": "card",
+    "width": 140,
+    "height": 100,
+    "child": {
+     "type": "box",
+     "padding": 12,
+     "contentAlign": "bottomStart",
+     "children": [
+      {
+       "type": "text",
+       "text": "Kyoto",
+       "style": "titleMedium"
+      }
+     ]
+    }
+   },
+   {
+    "type": "card",
+    "width": 140,
+    "height": 100,
+    "child": {
+     "type": "box",
+     "padding": 12,
+     "contentAlign": "bottomStart",
+     "children": [
+      {
+       "type": "text",
+       "text": "Oslo",
+       "style": "titleMedium"
+      }
+     ]
+    }
+   },
+   {
+    "type": "card",
+    "width": 140,
+    "height": 100,
+    "child": {
+     "type": "box",
+     "padding": 12,
+     "contentAlign": "bottomStart",
+     "children": [
+      {
+       "type": "text",
+       "text": "Lima",
+       "style": "titleMedium"
+      }
+     ]
+    }
+   },
+   {
+    "type": "card",
+    "width": 140,
+    "height": 100,
+    "child": {
+     "type": "box",
+     "padding": 12,
+     "contentAlign": "bottomStart",
+     "children": [
+      {
+       "type": "text",
+       "text": "Cairo",
+       "style": "titleMedium"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

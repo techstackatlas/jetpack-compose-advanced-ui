@@ -1,0 +1,32 @@
+title = "Debugging"
+icon = "bug_report"
+order = 20
+summary = "Find out what the app really does: logs, breakpoints and the live UI tree"
+
+[[items]]
+id = "logcat"
+title = "Logcat"
+what = "Shows the device's log: your Log.d/Log.e lines, crashes with their stack traces, and system messages, with search and filters."
+when = ["The app crashes or misbehaves and you need the stack trace.", "Following the order of events (lifecycle, network results) while you use the app."]
+how = ["Open it from View › Tool Windows › Logcat.", "Filter with queries such as package:mine level:error or tag:MyTag.", "Click a file link in a stack trace to jump to that line."]
+shortcut = "Alt+6"
+shortcut_mac = "⌘6"
+docs = "https://developer.android.com/studio/debug/logcat"
+
+[[items]]
+id = "debugger"
+title = "Debugger and breakpoints"
+what = "Pauses the app on a line so you can look at every variable, step through the code and evaluate expressions while it's stopped."
+when = ["A value is wrong and you don't know where it changes.", "Following a bug through coroutines or callbacks that logs can't explain."]
+how = ["Click the gutter next to a line to add a breakpoint (right-click it for a condition).", "Run with Debug instead of Run, or attach to a running app.", "Step over (F8), step into (F7), and use Evaluate Expression to try code on the paused state."]
+shortcut = "Shift+F9 · Ctrl+F8"
+shortcut_mac = "⌃D · ⌘F8"
+docs = "https://developer.android.com/studio/debug"
+
+[[items]]
+id = "layout-inspector"
+title = "Layout Inspector"
+what = "Shows the running app's UI tree: every composable with its parameters, size and position, a 3D view of the layers, and how many times each one recomposed."
+when = ["Something is the wrong size, out of place or hidden behind something else.", "A screen feels slow: recomposition counts show what redraws too often."]
+how = ["Run the app, then open View › Tool Windows › Layout Inspector (it follows the device in Running Devices).", "Click an element on the screen or in the tree to see its attributes.", "Turn on recomposition counts and look for numbers that keep rising while nothing changes."]
+docs = "https://developer.android.com/studio/debug/layout-inspector"

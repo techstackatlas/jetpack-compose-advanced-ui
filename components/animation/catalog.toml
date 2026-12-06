@@ -1,0 +1,69 @@
+id = "animation"
+title = "Animation"
+icon = "animation"
+order = 100
+summary = "Visibility, state-driven values, content changes, transitions and infinite animations."
+
+[[components]]
+id = "animated-visibility"
+title = "Animated visibility and size"
+summary = "Show, hide and resize with motion"
+purpose = "AnimatedVisibility runs an enter and exit animation when a boolean flips, and animateContentSize smoothly follows any change in a layout's size, such as text that expands."
+when = [
+  "Showing or hiding a block of content: details, banners, error messages.",
+  "Combine effects with plus: fadeIn() + expandVertically() so the items below slide instead of jumping.",
+  "animateContentSize() on a container whose content grows or shrinks, like expandable text.",
+]
+avoid = [
+  "Hiding content in a long list: use Modifier.animateItem() inside LazyColumn instead.",
+  "Putting animateContentSize after size modifiers such as padding: place it first, so it sees the final size.",
+]
+docs = "https://developer.android.com/develop/ui/compose/animation/composables-modifiers"
+file = "Animation.kt"
+variants = [
+  { id = "visibility", title = "AnimatedVisibility", function = "AnimatedVisibilitySample", note = "Fade and expand in, fade and shrink out." },
+  { id = "expandable-text", title = "Expandable text", function = "ExpandableTextSample", note = "animateContentSize animates the maxLines change." },
+]
+
+[[components]]
+id = "animate-as-state"
+title = "State-driven animations"
+summary = "Values that glide to their new target"
+purpose = "animate*AsState turns one target value into an animated one, and updateTransition drives several values from one state so they stay in sync. rememberInfiniteTransition repeats forever for loading or live indicators."
+when = [
+  "animateDpAsState or animateColorAsState for one or two properties that depend on a state.",
+  "updateTransition when size, colour and elevation must change together (selected cards).",
+  "rememberInfiniteTransition for pulses and shimmers that run while the screen is visible.",
+]
+avoid = [
+  "Reading an animated value in composition for every frame: read it inside graphicsLayer { } or drawBehind { } so only draw runs, not recomposition.",
+  "Infinite animations on many list items at once: they keep the frame clock running and drain the battery.",
+]
+docs = "https://developer.android.com/develop/ui/compose/animation/value-based"
+file = "Animation.kt"
+variants = [
+  { id = "toggle", title = "animate*AsState", function = "AnimateAsStateToggleSample", note = "Size and colour follow the selected state." },
+  { id = "transition", title = "updateTransition", function = "SelectableCardTransitionSample", note = "Border, elevation and scale animate as one transition." },
+  { id = "pulse", title = "Infinite transition", function = "PulsingDotSample", note = "A halo that grows and fades; read in graphicsLayer to skip recomposition." },
+]
+
+[[components]]
+id = "animated-content"
+title = "Animated content changes"
+summary = "Swap content with a transition"
+purpose = "AnimatedContent and Crossfade animate between different content when a state changes: AnimatedContent lets you describe the motion, Crossfade only fades."
+when = [
+  "AnimatedContent for counters, prices and steps where direction matters (slide up when the value grows).",
+  "Crossfade for switching between two or three screens or panels of similar size.",
+  "Give each animation a label so it shows up in Android Studio's Animation Preview.",
+]
+avoid = [
+  "Animating long text that changes every frame, such as a timer: the cost grows with the content.",
+  "Skipping the targetState parameter inside the lambda: read the lambda's value, not the outer state, or the old content jumps.",
+]
+docs = "https://developer.android.com/develop/ui/compose/animation/composables-modifiers"
+file = "Animation.kt"
+variants = [
+  { id = "counter", title = "AnimatedContent counter", function = "AnimatedCounterSample", note = "transitionSpec picks the slide direction." },
+  { id = "crossfade", title = "Crossfade", function = "CrossfadeSample", note = "Simple fade between two panels." },
+]

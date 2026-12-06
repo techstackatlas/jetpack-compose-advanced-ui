@@ -1,0 +1,28 @@
+title = "App Inspection"
+icon = "storage"
+order = 30
+summary = "Look inside a running app's database, network calls and background work"
+
+[[items]]
+id = "database"
+title = "Database Inspector"
+what = "Opens the app's SQLite and Room databases while it runs: browse tables, run queries and edit values, and watch tables update live."
+when = ["Checking what Room really saved after a write.", "Testing how a screen reacts to data you change by hand."]
+how = ["Run the app on API 26 or higher, open View › Tool Windows › App Inspection, then Database Inspector.", "Double-click a table to browse it; open a New Query tab to run SQL.", "Turn on Keep database connections open to inspect after the app closes them."]
+docs = "https://developer.android.com/studio/inspect/database"
+
+[[items]]
+id = "network"
+title = "Network Inspector"
+what = "Records the app's HTTP traffic (OkHttp and HttpURLConnection, including Retrofit): every request with its timing, headers and body."
+when = ["An API call fails or returns something unexpected.", "Checking that you don't send the same request twice, or too much data."]
+how = ["Open App Inspection › Network Inspector while the app runs.", "Use the app, select a range on the timeline and click a request to see its details.", "Use rules to change responses and test error handling without touching the server."]
+docs = "https://developer.android.com/studio/debug/network-profiler"
+
+[[items]]
+id = "background-tasks"
+title = "Background Task Inspector"
+what = "Lists the app's WorkManager jobs, alarms and wake locks: their state, constraints, chains and results."
+when = ["A worker never runs, runs twice or fails quietly.", "Checking the order of a chain of workers."]
+how = ["Open App Inspection › Background Task Inspector.", "Select a worker to see its constraints, tags and history, or the graph of its chain."]
+docs = "https://developer.android.com/studio/inspect/task"

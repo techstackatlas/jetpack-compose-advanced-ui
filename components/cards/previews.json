@@ -1,0 +1,215 @@
+{
+ "card/filled": {
+  "type": "card",
+  "variant": "filled",
+  "fill": true,
+  "margin": 16,
+  "child": {
+   "type": "column",
+   "padding": 16,
+   "children": [
+    {
+     "type": "text",
+     "text": "Storage almost full",
+     "style": "titleMedium"
+    },
+    {
+     "type": "text",
+     "text": "You have used 14.2 GB of 15 GB.",
+     "style": "bodyMedium"
+    }
+   ]
+  }
+ },
+ "card/elevated": {
+  "type": "card",
+  "variant": "elevated",
+  "fill": true,
+  "margin": 16,
+  "child": {
+   "type": "column",
+   "padding": 16,
+   "children": [
+    {
+     "type": "text",
+     "text": "Weekly summary",
+     "style": "titleMedium"
+    },
+    {
+     "type": "text",
+     "text": "12 workouts, 4 h 20 min active.",
+     "style": "bodyMedium"
+    }
+   ]
+  }
+ },
+ "card/outlined": {
+  "type": "card",
+  "variant": "outlined",
+  "fill": true,
+  "margin": 16,
+  "child": {
+   "type": "column",
+   "padding": 16,
+   "children": [
+    {
+     "type": "text",
+     "text": "Backup schedule",
+     "style": "titleMedium"
+    },
+    {
+     "type": "text",
+     "text": "Every night at 02:00 on Wi-Fi.",
+     "style": "bodyMedium"
+    }
+   ]
+  }
+ },
+ "card/clickable": {
+  "type": "card",
+  "variant": "elevated",
+  "fill": true,
+  "margin": 16,
+  "state": {
+   "saved": false
+  },
+  "onTap": {
+   "set": {}
+  },
+  "child": {
+   "type": "column",
+   "padding": [
+    16,
+    16,
+    16,
+    8
+   ],
+   "children": [
+    {
+     "type": "text",
+     "text": "Understanding recomposition",
+     "style": "titleMedium"
+    },
+    {
+     "type": "text",
+     "text": "8 min read",
+     "style": "bodySmall"
+    },
+    {
+     "type": "row",
+     "fill": true,
+     "justify": "end",
+     "wrap": true,
+     "children": [
+      {
+       "type": "button",
+       "text": {
+        "if": "saved",
+        "then": "Saved",
+        "else": "Save for later"
+       },
+       "variant": "text",
+       "onTap": {
+        "toggle": "saved"
+       }
+      },
+      {
+       "type": "button",
+       "text": "Share",
+       "variant": "text"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "media-card/media": {
+  "type": "card",
+  "fill": true,
+  "margin": 16,
+  "children": [
+   {
+    "type": "box",
+    "fill": true,
+    "height": 140,
+    "color": "primaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "icon",
+      "icon": "image",
+      "size": 48,
+      "tint": "onPrimaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "column",
+    "padding": 16,
+    "children": [
+     {
+      "type": "text",
+      "text": "Lisbon in three days",
+      "style": "titleMedium"
+     },
+     {
+      "type": "text",
+      "text": "Trams, tiles and custard tarts.",
+      "style": "bodyMedium"
+     }
+    ]
+   }
+  ]
+ },
+ "expandable-card/expanded": {
+  "type": "card",
+  "fill": true,
+  "margin": 16,
+  "state": {
+   "expanded": true
+  },
+  "child": {
+   "type": "column",
+   "padding": 16,
+   "children": [
+    {
+     "type": "row",
+     "fill": true,
+     "crossAlign": "center",
+     "children": [
+      {
+       "type": "icon",
+       "icon": "place"
+      },
+      {
+       "type": "text",
+       "text": "Pickup details",
+       "style": "titleMedium",
+       "flex": 1,
+       "padding": {
+        "start": 12
+       }
+      },
+      {
+       "type": "icon_button",
+       "icon": {
+        "if": "expanded",
+        "then": "expand_less",
+        "else": "expand_more"
+       },
+       "onTap": {
+        "toggle": "expanded"
+       }
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Collect your order at the front desk, 12 Harbour Street, from 9:00 to 18:00.",
+     "style": "bodyMedium",
+     "visibleIf": "expanded"
+    }
+   ]
+  }
+ }
+}

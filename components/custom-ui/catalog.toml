@@ -1,0 +1,67 @@
+id = "custom-ui"
+title = "Custom UI"
+icon = "draw"
+order = 120
+summary = "Canvas drawing, custom layouts and draw modifiers."
+
+[[components]]
+id = "canvas"
+title = "Canvas drawing"
+summary = "Charts and rings drawn by hand"
+purpose = "Canvas gives you a DrawScope to draw shapes, arcs and paths in pixels. It suits small custom visuals such as progress rings and charts that no ready-made component covers."
+when = [
+  "drawArc for progress rings and gauges.",
+  "drawRoundRect in a loop for simple bar charts from a fixed list.",
+  "Read theme colours outside the Canvas lambda, then use them inside.",
+]
+avoid = [
+  "Allocating objects or reading changing state inside the draw lambda on every frame when you can compute them once.",
+  "Complex interactive charts: use a charting library instead of rebuilding it.",
+]
+docs = "https://developer.android.com/develop/ui/compose/graphics/draw/overview"
+file = "CustomUi.kt"
+variants = [
+  { id = "donut", title = "Donut progress", function = "DonutProgressSample", note = "Two drawArc calls: the track and the progress." },
+  { id = "bars", title = "Bar chart", function = "BarChartSample", note = "Bars scale to the largest value; the best day is highlighted." },
+]
+
+[[components]]
+id = "custom-layout"
+title = "Custom layout"
+summary = "Write your own measuring and placing"
+purpose = "Layout lets you measure children and place them yourself. Use it when Row, Column and Box can't express the arrangement, such as chips that wrap onto new lines."
+when = [
+  "Wrapping tags and chips (on recent Compose versions FlowRow does this for you; Layout shows how).",
+  "Staggered or radial arrangements that need exact positions.",
+]
+avoid = [
+  "Measuring a child more than once: Compose throws an exception.",
+  "Writing your own layout when FlowRow, LazyVerticalStaggeredGrid or ConstraintLayout already fit.",
+]
+docs = "https://developer.android.com/develop/ui/compose/layouts/custom"
+file = "CustomUi.kt"
+variants = [
+  { id = "flow", title = "Flow layout", function = "FlowLayoutSample", note = "Measure each chip once, wrap when the row is full." },
+]
+
+[[components]]
+id = "draw-effects"
+title = "Draw modifiers and effects"
+summary = "Gradients, borders and shadows"
+purpose = "drawBehind and graphicsLayer change how a composable looks without changing its layout: custom borders, shadows, rotation, and brush-filled text."
+when = [
+  "drawBehind for backgrounds and borders that Modifier.border can't draw, like a sweep gradient.",
+  "graphicsLayer for shadow, rotation, alpha and scale, which run on the render thread without recomposition or relayout.",
+  "TextStyle(brush = …) for gradient headings.",
+]
+avoid = [
+  "Animating width, height or padding when scale or translation in graphicsLayer would do: those relayout every frame.",
+  "Heavy shadows on many list items: they are expensive to render.",
+]
+docs = "https://developer.android.com/develop/ui/compose/graphics/draw/modifiers"
+file = "CustomUi.kt"
+variants = [
+  { id = "gradient-border", title = "Gradient border", function = "GradientBorderSample", note = "drawBehind with a sweep gradient stroke." },
+  { id = "shadow-card", title = "Shadowed card", function = "ShadowedCardSample", note = "graphicsLayer sets shadow, shape and a slight tilt." },
+  { id = "gradient-text", title = "Gradient text", function = "GradientTextSample", note = "A Brush in TextStyle paints the glyphs." },
+]

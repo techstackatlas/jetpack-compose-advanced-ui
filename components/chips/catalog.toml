@@ -1,0 +1,30 @@
+id = "chips"
+title = "Chips"
+icon = "label"
+order = 40
+summary = "Assist, filter, input and suggestion chips for small actions, filters and tags."
+
+[[components]]
+id = "chip"
+title = "Chip"
+summary = "Small actions, filters and tags"
+purpose = "A chip is a compact element that triggers an action, toggles a filter, represents typed input or offers a suggestion. Material 3 has four types, one for each job."
+when = [
+  "Assist for a smart action related to the content (Add to calendar).",
+  "Filter in a row for multi-select filtering of a list (Vegan, Quick).",
+  "Input for items people entered, such as tags or recipients, removable with a close icon.",
+  "Suggestion for quick replies or search suggestions that the user may tap instead of typing.",
+]
+avoid = [
+  "Chips as the main call to action: use a button.",
+  "Long labels: chips are one short line, two or three words at most.",
+  "Many chips in one row without wrapping or scrolling; they get cut off on narrow phones.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/chip"
+file = "Chips.kt"
+variants = [
+  { id = "assist", title = "Assist", function = "AssistChipSample", note = "An action with a leading icon." },
+  { id = "filter", title = "Filter", function = "FilterChipsSample", note = "Multi-select; a check mark shows what is on." },
+  { id = "input", title = "Input", function = "InputChipsSample", note = "Tap a chip to remove it." },
+  { id = "suggestion", title = "Suggestion", function = "SuggestionChipsSample", note = "Quick replies the user can tap." },
+]

@@ -1,0 +1,69 @@
+{
+ "chip/assist": {
+  "type": "chip",
+  "variant": "assist",
+  "text": "Add to calendar",
+  "icon": "event"
+ },
+ "chip/filter": {
+  "type": "row",
+  "gap": 8,
+  "wrap": true,
+  "children": [
+   {
+    "type": "chip",
+    "variant": "filter",
+    "text": "Vegan",
+    "selected": true
+   },
+   {
+    "type": "chip",
+    "variant": "filter",
+    "text": "Gluten free",
+    "selected": false
+   },
+   {
+    "type": "chip",
+    "variant": "filter",
+    "text": "Quick",
+    "selected": false
+   }
+  ]
+ },
+ "chip/input": {
+  "type": "row",
+  "gap": 8,
+  "wrap": true,
+  "children": [
+   {
+    "type": "chip",
+    "variant": "input",
+    "text": "Android"
+   },
+   {
+    "type": "chip",
+    "variant": "input",
+    "text": "Compose"
+   }
+  ]
+ },
+ "chip/suggestion": {
+  "type": "row",
+  "gap": 8,
+  "wrap": true,
+  "children": [
+   {
+    "type": "chip",
+    "text": "Sounds good"
+   },
+   {
+    "type": "chip",
+    "text": "Running late"
+   },
+   {
+    "type": "chip",
+    "text": "Thanks!"
+   }
+  ]
+ }
+}

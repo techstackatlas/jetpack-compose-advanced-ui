@@ -1,0 +1,3 @@
+# Keep Windows scripts in CRLF and Unix scripts in LF, as Gradle generates them.
+*.bat text eol=crlf
+gradlew text eol=lf

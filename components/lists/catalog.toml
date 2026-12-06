@@ -1,0 +1,90 @@
+id = "lists"
+title = "Lists"
+icon = "view_list"
+order = 60
+summary = "List items, sticky headers, selection, grids, carousels and swipe to dismiss."
+
+[[components]]
+id = "list-item"
+title = "List item"
+summary = "One row with text, icons and controls"
+purpose = "ListItem lays out a row with a headline, optional supporting text and leading and trailing content, and handles the Material spacing and one, two or three line heights for you."
+when = [
+  "One line for short labels (a folder name with its file count).",
+  "Two lines for a name with a detail (a contact and last seen).",
+  "Three lines when the supporting text can wrap (an email preview); set maxLines on it.",
+  "Trailing Switch or Checkbox for settings; make the whole row clickable.",
+]
+avoid = [
+  "More than three lines of text: use a card or a detail screen.",
+  "Putting several unrelated actions in the trailing slot.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/list"
+file = "Lists.kt"
+variants = [
+  { id = "one-line", title = "One line", function = "OneLineListItemSample", note = "Leading icon and a short trailing label." },
+  { id = "two-line", title = "Two lines", function = "TwoLineListItemSample", note = "Supporting text and a trailing action icon." },
+  { id = "three-line", title = "Three lines", function = "ThreeLineListItemSample", note = "Overline plus wrapping supporting text." },
+  { id = "switch", title = "With switch", function = "SwitchListItemSample", note = "Clicking the row toggles the switch." },
+]
+
+[[components]]
+id = "lazy-column"
+title = "Lazy column"
+summary = "Long vertical lists that only compose what is visible"
+purpose = "LazyColumn composes and lays out only the rows on screen, so it handles thousands of items. Sticky headers keep the current section title pinned while people scroll."
+when = [
+  "Any list of more than a handful of items or of unknown length.",
+  "Grouped data such as contacts by letter or messages by day (stickyHeader).",
+  "Selectable rows with dividers, keeping the selected ids in state.",
+]
+avoid = [
+  "A Column with verticalScroll for long lists: it composes every row at once.",
+  "Putting a LazyColumn inside another vertical scroller: its height becomes unbounded.",
+]
+docs = "https://developer.android.com/develop/ui/compose/lists"
+file = "Lists.kt"
+variants = [
+  { id = "sticky-header", title = "Sticky headers", function = "StickyHeaderListSample", note = "Give it a bounded height; stickyHeader pins each letter." },
+  { id = "selection", title = "Dividers and selection", function = "SelectableListSample", note = "Tint selected rows and separate rows with HorizontalDivider." },
+]
+
+[[components]]
+id = "lazy-grid-row"
+title = "Grids and carousels"
+summary = "Items laid out in a grid or a horizontal row"
+purpose = "LazyVerticalGrid arranges items in columns and LazyRow scrolls them sideways. Both are lazy, like LazyColumn."
+when = [
+  "A grid for photo albums, categories and app shortcuts.",
+  "GridCells.Adaptive when the column count should follow the screen width.",
+  "A LazyRow carousel of cards for a featured section above a vertical feed.",
+]
+avoid = [
+  "Items that need long text; narrow columns truncate it.",
+  "Hiding essential content in a horizontal row where people may not scroll.",
+]
+docs = "https://developer.android.com/develop/ui/compose/lists"
+file = "Lists.kt"
+variants = [
+  { id = "grid", title = "Vertical grid", function = "PhotoGridSample", note = "Three fixed columns with 8 dp gaps." },
+  { id = "carousel", title = "Card carousel", function = "CardCarouselSample", note = "LazyRow with fixed width cards; the next card peeks in." },
+]
+
+[[components]]
+id = "swipe-to-dismiss"
+title = "Swipe to dismiss"
+summary = "Swipe a row to delete or archive it"
+purpose = "SwipeToDismissBox wraps a row and reveals a background while it is dragged. When the swipe passes the threshold your code removes the item."
+when = [
+  "Quick delete or archive on rows people clear often (messages, reminders).",
+  "Always pair it with an Undo snackbar.",
+]
+avoid = [
+  "Swipe as the only way to delete: provide a menu or button too, for accessibility.",
+  "Irreversible actions with no undo.",
+]
+docs = "https://developer.android.com/develop/ui/compose/touch-input/user-interactions/swipe-to-dismiss"
+file = "Lists.kt"
+variants = [
+  { id = "row", title = "Delete row", function = "SwipeToDismissSample", note = "Resting state; swiping left shows the red delete background." },
+]

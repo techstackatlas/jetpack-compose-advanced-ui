@@ -1,0 +1,67 @@
+id = "cards"
+title = "Cards"
+icon = "dashboard"
+order = 50
+summary = "Filled, elevated and outlined cards, media cards, clickable cards and expandable cards."
+
+[[components]]
+id = "card"
+title = "Card"
+summary = "A container for one group of related content"
+purpose = "A card groups related content and actions about a single subject, such as an article, a setting or a summary. Material 3 has three styles that differ in how the card separates from the background."
+when = [
+  "Filled for a quiet container that sits well on any surface (a status message).",
+  "Elevated for a card that should stand out from a plain background (a summary).",
+  "Outlined for cards in a dense list or on a surface that already has a shadow.",
+  "Pass onClick when the whole card opens a detail screen, and keep the actions inside as text buttons.",
+]
+avoid = [
+  "Cards inside cards: the nesting hides which area is tappable.",
+  "A card for a single line of text; use a list item or plain text instead.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/card"
+file = "Cards.kt"
+variants = [
+  { id = "filled", title = "Filled", function = "FilledCardSample", note = "Tinted container, no shadow." },
+  { id = "elevated", title = "Elevated", function = "ElevatedCardSample", note = "A shadow lifts it off the background." },
+  { id = "outlined", title = "Outlined", function = "OutlinedCardSample", note = "A thin border instead of a shadow." },
+  { id = "clickable", title = "Clickable with actions", function = "ClickableActionCardSample", note = "The card opens the article; the buttons act on it." },
+]
+
+[[components]]
+id = "media-card"
+title = "Media card"
+summary = "A card led by a picture"
+purpose = "A media card puts an image or illustration on top of a title and a short description. It is how content such as places, recipes and articles is shown in a browsable feed."
+when = [
+  "Content where the picture helps people choose (travel, food, news).",
+  "A fixed image height keeps rows of cards aligned in a feed.",
+]
+avoid = [
+  "Decorative images that carry no meaning; they only push the text down.",
+  "Text over a photo without a scrim: contrast depends on the image.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/card"
+file = "Cards.kt"
+variants = [
+  { id = "media", title = "Media on top", function = "MediaCardSample", note = "Swap the Box for an Image in your own app." },
+]
+
+[[components]]
+id = "expandable-card"
+title = "Expandable card"
+summary = "Details that open on demand"
+purpose = "An expandable card shows a title and reveals more content when people tap its toggle. State lives in the composable and AnimatedVisibility animates the change."
+when = [
+  "Secondary details that most people do not need on first view (an address, terms).",
+  "A short list of cards where each can open independently.",
+]
+avoid = [
+  "Hiding the information people need to finish a task.",
+  "Long content that should have its own screen.",
+]
+docs = "https://developer.android.com/develop/ui/compose/animation/composables-modifiers"
+file = "Cards.kt"
+variants = [
+  { id = "expanded", title = "Expanded", function = "ExpandableCardSample", note = "The icon button flips between expand and collapse." },
+]

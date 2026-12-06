@@ -1,0 +1,74 @@
+title = "Shortcuts that save hours"
+icon = "keyboard"
+order = 60
+summary = "The keys experienced Android developers press all day"
+
+[[items]]
+id = "search-everywhere"
+title = "Search Everywhere"
+what = "One search box for files, classes, symbols, settings and actions."
+when = ["Opening any file or class by name without the project tree."]
+how = ["Press Shift twice, type part of a name (camel-case initials work), press Enter."]
+shortcut = "Shift Shift"
+shortcut_mac = "⇧⇧"
+docs = "https://developer.android.com/studio/intro/keyboard-shortcuts"
+
+[[items]]
+id = "find-action"
+title = "Find Action"
+what = "Runs any menu command by name, and shows its shortcut so you learn it."
+when = ["You know what you want to do but not where the menu is."]
+how = ["Press the shortcut, type the action (for example \"reformat\" or \"layout inspector\"), press Enter."]
+shortcut = "Ctrl+Shift+A"
+shortcut_mac = "⌘⇧A"
+docs = "https://developer.android.com/studio/intro/keyboard-shortcuts"
+
+[[items]]
+id = "quick-fix"
+title = "Show Context Actions"
+what = "Quick fixes and refactors for the code under the cursor: add an import, wrap in a composable, create a function, fix a warning."
+when = ["The editor underlines something, or you want to change the code around the cursor."]
+how = ["Put the cursor on the code, press the shortcut and pick an action."]
+shortcut = "Alt+Enter"
+shortcut_mac = "⌥↩"
+docs = "https://developer.android.com/studio/intro/keyboard-shortcuts"
+
+[[items]]
+id = "rename"
+title = "Rename and extract"
+what = "Safe refactors that update every usage: rename a symbol, or extract code into a variable or function."
+when = ["Cleaning up code: a better name, or a composable that grew too big."]
+how = ["Rename: put the cursor on a name and press Shift+F6.", "Extract function: select code and press Ctrl+Alt+M (⌘⌥M on Mac); extract variable: Ctrl+Alt+V (⌘⌥V)."]
+shortcut = "Shift+F6"
+shortcut_mac = "⇧F6"
+docs = "https://developer.android.com/studio/intro/keyboard-shortcuts"
+
+[[items]]
+id = "navigate"
+title = "Go to declaration and usages"
+what = "Jump to where a symbol is defined, or list every place it's used."
+when = ["Reading unfamiliar code or a library's source."]
+how = ["Go to declaration: Ctrl+B (⌘B), or Ctrl/⌘-click the name.", "Find usages: Alt+F7 (⌥F7). Recent files: Ctrl+E (⌘E)."]
+shortcut = "Ctrl+B"
+shortcut_mac = "⌘B"
+docs = "https://developer.android.com/studio/intro/keyboard-shortcuts"
+
+[[items]]
+id = "live-templates"
+title = "Live templates"
+what = "Short abbreviations that expand into code; Android Studio ships Compose ones such as comp (a composable function) and prev (a preview)."
+when = ["Writing the same boilerplate again and again."]
+how = ["Type comp or prev in a Kotlin file and press Tab.", "See or add templates in Settings › Editor › Live Templates; insert one from a list with Ctrl+J (⌘J)."]
+shortcut = "Ctrl+J"
+shortcut_mac = "⌘J"
+docs = "https://developer.android.com/develop/ui/compose/tooling#live-templates"
+
+[[items]]
+id = "reformat"
+title = "Reformat code"
+what = "Formats the file (or the selection) to the project's code style and can optimize imports at the same time."
+when = ["Before every commit, so diffs stay clean."]
+how = ["Press the shortcut; press it with Shift as well (Ctrl+Alt+Shift+L, ⌘⌥⇧L) for options such as Optimize imports."]
+shortcut = "Ctrl+Alt+L"
+shortcut_mac = "⌘⌥L"
+docs = "https://developer.android.com/studio/intro/keyboard-shortcuts"

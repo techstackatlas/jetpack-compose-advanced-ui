@@ -1,0 +1,88 @@
+id = "selection"
+title = "Selection controls"
+icon = "toggle_on"
+order = 30
+summary = "Checkboxes, radio buttons, switches and sliders for choosing values."
+
+[[components]]
+id = "checkbox"
+title = "Checkbox"
+summary = "Pick any number of options"
+purpose = "A checkbox lets people select one or more items from a list, or turn a single option on or off that takes effect after they submit. A tri-state checkbox shows a parent whose children are partly selected."
+when = [
+  "Several independent options (toppings, filters).",
+  "A single agreement that must be ticked before continuing.",
+  "A parent checkbox that selects all children, using TriStateCheckbox.",
+]
+avoid = [
+  "Settings that apply instantly: use a switch.",
+  "Options where only one choice is valid: use radio buttons.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/checkbox"
+file = "Selection.kt"
+variants = [
+  { id = "basic", title = "Basic", function = "CheckboxSample", note = "A bare checkbox; always pair it with a label." },
+  { id = "labeled", title = "With label", function = "LabeledCheckboxSample", note = "Make the whole row toggleable for a larger touch target." },
+  { id = "tri-state", title = "Tri-state parent", function = "TriStateCheckboxSample", note = "The parent is indeterminate while only some children are on." },
+]
+
+[[components]]
+id = "radio-button"
+title = "Radio button"
+summary = "Pick exactly one option"
+purpose = "Radio buttons show all options of a short list and let people choose exactly one. Selecting one clears the others."
+when = [
+  "Two to five mutually exclusive options that people should compare (shipping speed).",
+  "A choice made in a form and applied on submit.",
+]
+avoid = [
+  "More than about six options: use an exposed dropdown menu.",
+  "A group with nothing selected by default when a sensible default exists.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/radio-button"
+file = "Selection.kt"
+variants = [
+  { id = "group", title = "Group", function = "RadioGroupSample", note = "selectableGroup plus a selectable row for each option." },
+]
+
+[[components]]
+id = "switch"
+title = "Switch"
+summary = "Turn one setting on or off"
+purpose = "A switch toggles a single setting and the change applies immediately. The label says what it controls, and the position says its state."
+when = [
+  "Settings that take effect at once (notifications, dark mode).",
+  "An icon in the thumb when it makes the state clearer.",
+]
+avoid = [
+  "Choices that need a Save button: use a checkbox.",
+  "Labels that describe the action instead of the setting (\"Turn on\").",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/switch"
+file = "Selection.kt"
+variants = [
+  { id = "basic", title = "With label", function = "SwitchSample", note = "Label on the left, switch on the right." },
+  { id = "icon", title = "Icon thumb", function = "IconSwitchSample", note = "thumbContent draws a check or a cross." },
+]
+
+[[components]]
+id = "slider"
+title = "Slider"
+summary = "Choose a value from a range"
+purpose = "A slider picks a number by dragging along a track. It suits values where the exact number matters less than the position: volume, brightness, price range."
+when = [
+  "Continuous values where small changes are fine (volume).",
+  "Stepped sliders with steps when only a few values make sense (text size).",
+  "RangeSlider when people choose a minimum and a maximum (price filter).",
+]
+avoid = [
+  "Values people must type exactly: use a text field.",
+  "Sliders near the screen edge, where they clash with system gestures.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/slider"
+file = "Selection.kt"
+variants = [
+  { id = "continuous", title = "Continuous", function = "SliderSample", note = "Show the current value in a label." },
+  { id = "stepped", title = "Stepped", function = "SteppedSliderSample", note = "steps = 5 gives six stops with tick marks." },
+  { id = "range", title = "Range", function = "RangeSliderSample", note = "Two thumbs for a minimum and a maximum." },
+]

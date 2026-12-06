@@ -1,0 +1,88 @@
+id = "feedback"
+title = "Feedback"
+icon = "hourglass"
+order = 90
+summary = "Progress indicators, snackbars, badges and empty or error states."
+
+[[components]]
+id = "progress"
+title = "Progress indicators"
+summary = "Show that work is under way"
+purpose = "Progress indicators tell people the app is busy. Determinate ones show how far along it is; indeterminate ones just show that something is happening."
+when = [
+  "Determinate when you know the progress: uploads, downloads, multi-step forms.",
+  "Indeterminate when the duration is unknown: loading a screen, checking for updates.",
+  "Linear for a whole screen or a card; circular for a small area or inside a button.",
+]
+avoid = [
+  "An indeterminate indicator for work that takes more than a few seconds and could report progress.",
+  "Showing several indicators on one screen for the same load.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/progress"
+file = "Feedback.kt"
+variants = [
+  { id = "linear", title = "Linear", function = "LinearProgressSample", note = "Pass progress as a lambda to avoid recomposing the parent." },
+  { id = "linear-indeterminate", title = "Linear, indeterminate", function = "IndeterminateLinearProgressSample", note = "Animates until the work is done." },
+  { id = "circular", title = "Circular", function = "CircularProgressSample", note = "Compact, good beside a label." },
+  { id = "circular-indeterminate", title = "Circular, indeterminate", function = "IndeterminateCircularProgressSample", note = "The usual loading spinner." },
+]
+
+[[components]]
+id = "snackbar"
+title = "Snackbar"
+summary = "A short message after an action"
+purpose = "A snackbar briefly tells people the result of something they did, and can offer one action such as Undo. It does not block the screen."
+when = [
+  "Confirming an action that finished (Message sent).",
+  "Offering to undo a destructive action (Photo deleted, Undo).",
+  "In real screens, show it with SnackbarHost and SnackbarHostState inside a Scaffold.",
+]
+avoid = [
+  "Errors people must act on: use an inline message or a dialog.",
+  "More than one action or long text.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/snackbar"
+file = "Feedback.kt"
+variants = [
+  { id = "basic", title = "Message only", function = "SnackbarSample", note = "One short line of text." },
+  { id = "action", title = "With action", function = "SnackbarActionSample", note = "A text button on the end, such as Undo." },
+]
+
+[[components]]
+id = "badge"
+title = "Badge"
+summary = "A small count or dot on an icon"
+purpose = "A badge marks an icon with new or unread items. A dot says that something is new; a number says how many."
+when = [
+  "Unread counts on navigation items and toolbar icons.",
+  "A plain dot when the exact number does not matter.",
+]
+avoid = [
+  "Large numbers: show 99+ instead of the exact count.",
+  "Badges on many icons at once: they stop meaning anything.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/badges"
+file = "Feedback.kt"
+variants = [
+  { id = "badged-box", title = "Dot and counts", function = "BadgeSample", note = "BadgedBox places the badge on the icon's corner." },
+]
+
+[[components]]
+id = "empty-error-state"
+title = "Empty and error states"
+summary = "Say what happened and what to do"
+purpose = "An empty or error state replaces content that cannot be shown. It uses an icon, a short title, one line of explanation and a button for the next step."
+when = [
+  "A list or search with no results yet (No messages yet).",
+  "A failed load, such as no connection, with a Try again button.",
+]
+avoid = [
+  "A blank screen with no explanation.",
+  "Technical error codes as the only text.",
+]
+docs = "https://developer.android.com/develop/ui/compose/designsystems/material3"
+file = "Feedback.kt"
+variants = [
+  { id = "empty", title = "Empty", function = "EmptyStateSample", note = "Explain why it is empty and offer a first step." },
+  { id = "error", title = "Error", function = "ErrorStateSample", note = "Name the problem and offer a retry." },
+]

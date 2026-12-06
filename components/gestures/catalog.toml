@@ -1,0 +1,66 @@
+id = "gestures"
+title = "Gestures"
+icon = "gesture"
+order = 110
+summary = "Taps, drags, pinch and pull to refresh."
+
+[[components]]
+id = "tap-gestures"
+title = "Tap gestures"
+summary = "Click, double-click and long-press"
+purpose = "Modifier.clickable adds a tap with a ripple and accessibility support; combinedClickable adds double-click and long-click to the same element."
+when = [
+  "clickable on any layout that acts like a button, after clip() so the ripple is cut to the shape.",
+  "combinedClickable for secondary actions: double-tap to like, long-press to select.",
+]
+avoid = [
+  "Hiding the only way to do something behind a long-press or double-tap: people won't find it.",
+  "pointerInput { detectTapGestures } just for a click: you lose the ripple, focus and TalkBack actions.",
+]
+docs = "https://developer.android.com/develop/ui/compose/touch-input/pointer-input/tap-and-press"
+file = "Gestures.kt"
+variants = [
+  { id = "clickable", title = "Clickable", function = "ClickableRippleSample", note = "clip first so the ripple matches the shape." },
+  { id = "combined", title = "Combined clickable", function = "CombinedClickableSample", note = "Click, double-click and long-click on one element." },
+]
+
+[[components]]
+id = "drag-and-transform"
+title = "Drag and transform"
+summary = "Move, slide, pinch and rotate"
+purpose = "draggable follows a finger along one axis, detectDragGestures in pointerInput follows it in two, and transformable handles pinch-zoom, rotation and pan together."
+when = [
+  "draggable for one axis: sliders, slide-to-confirm, drawers.",
+  "detectDragGestures for free movement: chips, stickers, reorder handles.",
+  "transformable for zoomable images and maps.",
+]
+avoid = [
+  "Moving things with Modifier.offset(x.dp): use the lambda form offset { } and graphicsLayer { } so dragging does not recompose every frame.",
+  "Forgetting limits: coerceIn keeps the item inside its container.",
+]
+docs = "https://developer.android.com/develop/ui/compose/touch-input/pointer-input/drag-swipe-fling"
+file = "Gestures.kt"
+variants = [
+  { id = "chip", title = "Draggable chip", function = "DraggableChipSample", note = "detectDragGestures gives the drag amount in pixels." },
+  { id = "slider", title = "Slide to confirm", function = "SlideToConfirmSample", note = "Horizontal draggable clamped to the track." },
+  { id = "pinch-zoom", title = "Pinch to zoom", function = "PinchZoomBoxSample", note = "One transformable state for zoom, rotation and pan." },
+]
+
+[[components]]
+id = "pull-to-refresh"
+title = "Pull to refresh"
+summary = "Pull a list down to reload"
+purpose = "PullToRefreshBox wraps a scrollable list and shows a progress indicator when people pull down at the top; you decide when refreshing starts and ends."
+when = [
+  "Feeds, inboxes and lists whose data comes from the network.",
+  "Keep isRefreshing in your ViewModel so it matches the real loading state.",
+]
+avoid = [
+  "Using it as the only way to reload: add a retry button for errors.",
+  "Wrapping content that does not scroll: the pull gesture needs a scrollable child.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/pull-to-refresh"
+file = "Gestures.kt"
+variants = [
+  { id = "box", title = "PullToRefreshBox", function = "PullToRefreshSample", note = "Resting state; pull the list down to reload." },
+]

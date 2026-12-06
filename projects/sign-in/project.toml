@@ -1,0 +1,22 @@
+title = "Sign-in screen"
+icon = "person"
+order = 10
+level = "Intermediate"
+summary = "A sign-in form that validates as you type, with a password toggle and a disabled button until it's ready"
+file = "SignInScreen.kt"
+function = "SignInScreen"
+learn = [
+  "Hold form state with rememberSaveable so it survives rotation.",
+  "Derive errors and the button's enabled state from the state instead of storing them.",
+  "Use keyboard types and IME actions so the keyboard fits each field.",
+  "Split a reusable PasswordField out of the screen.",
+]
+uses = ["OutlinedTextField", "Checkbox", "Button and OutlinedButton", "TextButton", "HorizontalDivider", "Surface"]
+steps = [
+  "Lay out a Column with 16 dp spacing inside a Surface.",
+  "Add the email field with a leading icon, an email keyboard and an error message.",
+  "Write PasswordField with a visibility toggle and PasswordVisualTransformation.",
+  "Add the remember-me row and the Forgot? link.",
+  "Enable Sign in only when the email is valid and the password has 8 characters.",
+  "Finish with the divider and the Create an account button.",
+]

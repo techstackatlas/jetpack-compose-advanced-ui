@@ -1,0 +1,169 @@
+{
+ "progress/linear": {
+  "type": "column",
+  "fill": true,
+  "padding": 16,
+  "gap": 8,
+  "crossAlign": "stretch",
+  "children": [
+   {
+    "type": "text",
+    "text": "Uploading photo… 60%",
+    "style": "bodyMedium"
+   },
+   {
+    "type": "progress",
+    "variant": "linear",
+    "value": 0.6
+   }
+  ]
+ },
+ "progress/linear-indeterminate": {
+  "type": "column",
+  "fill": true,
+  "padding": 16,
+  "gap": 8,
+  "crossAlign": "stretch",
+  "children": [
+   {
+    "type": "text",
+    "text": "Checking for updates…",
+    "style": "bodyMedium"
+   },
+   {
+    "type": "progress",
+    "variant": "linear"
+   }
+  ]
+ },
+ "progress/circular": {
+  "type": "row",
+  "padding": 16,
+  "gap": 16,
+  "crossAlign": "center",
+  "children": [
+   {
+    "type": "progress",
+    "value": 0.75
+   },
+   {
+    "type": "text",
+    "text": "Downloaded 75%",
+    "style": "bodyMedium"
+   }
+  ]
+ },
+ "progress/circular-indeterminate": {
+  "type": "row",
+  "padding": 16,
+  "gap": 16,
+  "crossAlign": "center",
+  "children": [
+   {
+    "type": "progress"
+   },
+   {
+    "type": "text",
+    "text": "Loading your feed…",
+    "style": "bodyMedium"
+   }
+  ]
+ },
+ "snackbar/basic": {
+  "type": "snackbar",
+  "text": "Message sent",
+  "margin": 16
+ },
+ "snackbar/action": {
+  "type": "snackbar",
+  "text": "Photo deleted",
+  "action": "Undo",
+  "margin": 16
+ },
+ "badge/badged-box": {
+  "type": "row",
+  "padding": 16,
+  "gap": 24,
+  "crossAlign": "center",
+  "children": [
+   {
+    "type": "badge",
+    "icon": "notifications",
+    "text": ""
+   },
+   {
+    "type": "badge",
+    "icon": "shopping_cart",
+    "text": "8"
+   },
+   {
+    "type": "badge",
+    "icon": "inbox",
+    "text": "99+"
+   }
+  ]
+ },
+ "empty-error-state/empty": {
+  "type": "column",
+  "fill": true,
+  "padding": 24,
+  "crossAlign": "center",
+  "gap": 8,
+  "children": [
+   {
+    "type": "icon",
+    "icon": "inbox",
+    "size": 64,
+    "tint": "onSurfaceVariant"
+   },
+   {
+    "type": "text",
+    "text": "No messages yet",
+    "style": "titleMedium"
+   },
+   {
+    "type": "text",
+    "text": "When someone writes to you, the message shows up here.",
+    "style": "bodyMedium",
+    "textColor": "onSurfaceVariant",
+    "textAlign": "center"
+   },
+   {
+    "type": "button",
+    "text": "Write a message",
+    "variant": "outlined"
+   }
+  ]
+ },
+ "empty-error-state/error": {
+  "type": "column",
+  "fill": true,
+  "padding": 24,
+  "crossAlign": "center",
+  "gap": 8,
+  "children": [
+   {
+    "type": "icon",
+    "icon": "cloud_off",
+    "size": 64,
+    "tint": "error"
+   },
+   {
+    "type": "text",
+    "text": "You're offline",
+    "style": "titleMedium"
+   },
+   {
+    "type": "text",
+    "text": "Check your connection and try again.",
+    "style": "bodyMedium",
+    "textColor": "onSurfaceVariant",
+    "textAlign": "center"
+   },
+   {
+    "type": "button",
+    "text": "Try again"
+   }
+  ]
+ }
+}

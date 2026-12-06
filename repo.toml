@@ -1,0 +1,8 @@
+# Where the catalog links to. Set public = true once the GitHub repository is public: the course app shows
+# "View on GitHub" links only then.
+name = "jetpack-compose-advanced-ui"
+url = "https://github.com/techstackatlas/jetpack-compose-advanced-ui"
+branch = "main"
+public = false
+app_name = "Learn Kotlin App Development"
+play_url = "https://play.google.com/store/apps/details?id=com.androidappdevelopment.learnandroidstudio"

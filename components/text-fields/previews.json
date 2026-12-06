@@ -1,0 +1,74 @@
+{
+ "text-field/filled": {
+  "type": "text_field",
+  "label": "Full name"
+ },
+ "text-field/outlined": {
+  "type": "text_field",
+  "variant": "outlined",
+  "label": "City"
+ },
+ "text-field/icons": {
+  "type": "text_field",
+  "variant": "outlined",
+  "label": "Email",
+  "value": "alex@example.com",
+  "leading": "email",
+  "trailing": "clear",
+  "supporting": "We only use it to send receipts",
+  "keyboard": "email"
+ },
+ "text-field/counter": {
+  "type": "text_field",
+  "variant": "outlined",
+  "label": "Album title",
+  "value": "Weekend trip",
+  "maxLength": 20
+ },
+ "text-field/multiline": {
+  "type": "text_field",
+  "variant": "outlined",
+  "label": "Message",
+  "placeholder": "Tell us what happened",
+  "lines": 3,
+  "fill": true
+ },
+ "secure-input/password": {
+  "type": "text_field",
+  "variant": "outlined",
+  "label": "Password",
+  "value": "hunter2",
+  "password": true
+ },
+ "secure-input/code": {
+  "type": "text_field",
+  "variant": "outlined",
+  "label": "Verification code",
+  "supporting": "6 digits from the SMS",
+  "keyboard": "number",
+  "digitsOnly": true,
+  "limit": 6
+ },
+ "search-bar/docked": {
+  "type": "search_bar",
+  "placeholder": "Search recipes"
+ },
+ "search-bar/field": {
+  "type": "text_field",
+  "variant": "rounded",
+  "placeholder": "Search messages",
+  "leading": "search",
+  "fill": true
+ },
+ "dropdown-field/closed": {
+  "type": "dropdown",
+  "label": "Country",
+  "options": [
+   "Canada",
+   "India",
+   "Japan",
+   "Brazil"
+  ],
+  "selected": "India"
+ }
+}

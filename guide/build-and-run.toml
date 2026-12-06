@@ -1,0 +1,46 @@
+title = "Build, run and devices"
+icon = "build"
+order = 50
+summary = "Gradle, build variants and the devices you run the app on"
+
+[[items]]
+id = "gradle"
+title = "Gradle and version catalogs"
+what = "Gradle builds the app from build.gradle.kts files; a version catalog (gradle/libs.versions.toml) keeps every library and plugin version in one place."
+when = ["Adding a library or updating a version.", "Sharing the same versions between several modules."]
+how = ["Add the version and library to libs.versions.toml, then use it as implementation(libs.some.library).", "Sync the project (the elephant button) after changing Gradle files.", "Open the Gradle tool window to run tasks such as assembleRelease or test."]
+docs = "https://developer.android.com/build/migrate-to-catalogs"
+
+[[items]]
+id = "build-variants"
+title = "Build variants"
+what = "Build types (debug, release) and product flavors (such as free and paid) combine into variants, each with its own code, resources and settings."
+when = ["Keeping a debug build with logging next to a shrunk, signed release build.", "Shipping several editions of the app from one project."]
+how = ["Define buildTypes and productFlavors in the module's build.gradle.kts.", "Pick the variant to run in View › Tool Windows › Build Variants.", "Put variant-only code in folders such as src/debug or src/free."]
+docs = "https://developer.android.com/build/build-variants"
+
+[[items]]
+id = "device-manager"
+title = "Device Manager and the emulator"
+what = "Creates and starts virtual devices (phones, tablets, foldables, Wear OS, TV) and lists connected physical devices."
+when = ["Testing on screen sizes and Android versions you don't own.", "Checking foldable postures, rotation, low memory or bad networks."]
+how = ["Open View › Tool Windows › Device Manager and add a device with a recent system image.", "Use the emulator's extended controls (the … button) for location, network, battery and sensors.", "Pair a real phone over Wi-Fi from the same window."]
+docs = "https://developer.android.com/studio/run/managing-avds"
+
+[[items]]
+id = "apply-changes"
+title = "Run and Apply Changes"
+what = "Run installs and starts the app; Apply Changes pushes code or resource changes to the running app without reinstalling."
+when = ["Run: the first launch, or after changing the manifest or Gradle files.", "Apply Changes: small code or resource edits, to keep your place in the app."]
+how = ["Pick a device in the toolbar and click Run.", "After an edit, use Apply Changes and Restart Activity, or Apply Code Changes for method bodies only."]
+shortcut = "Shift+F10 · Ctrl+F10"
+shortcut_mac = "⌃R · ⌃⌘R"
+docs = "https://developer.android.com/studio/run"
+
+[[items]]
+id = "device-explorer"
+title = "Device Explorer"
+what = "Browses the files on a device or emulator, including the app's private folder: databases, shared preferences, DataStore files and caches."
+when = ["Checking what the app wrote to disk.", "Pulling a file off the device, or pushing a test file onto it."]
+how = ["Open View › Tool Windows › Device Explorer.", "Go to data/data/<your package> (debuggable apps only) and right-click a file to save or delete it."]
+docs = "https://developer.android.com/studio/debug/device-file-explorer"

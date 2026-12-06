@@ -1,0 +1,90 @@
+id = "text-fields"
+title = "Text fields"
+icon = "text_fields"
+order = 20
+summary = "Filled and outlined fields, password and code entry, search bars and dropdown menus."
+
+[[components]]
+id = "text-field"
+title = "Text field"
+summary = "Let people type a value"
+purpose = "A text field collects typed input: names, emails, messages. Material 3 has a filled and an outlined style; both support a label, icons, supporting text and an error state."
+when = [
+  "Filled for forms on plain backgrounds; outlined when fields sit on busy or coloured surfaces.",
+  "Supporting text for hints and character counters; isError plus a message for validation.",
+  "Set keyboardOptions (email, number) so the right keyboard opens.",
+  "minLines and maxLines for multi-line input such as feedback or notes.",
+]
+avoid = [
+  "Using the placeholder as the only label: it disappears as soon as people type.",
+  "Showing errors before people have finished typing; validate on blur or submit.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/text-field"
+file = "TextFields.kt"
+variants = [
+  { id = "filled", title = "Filled", function = "FilledTextFieldSample", note = "TextField: strong emphasis, good in forms." },
+  { id = "outlined", title = "Outlined", function = "OutlinedTextFieldSample", note = "OutlinedTextField: lighter, works on any surface." },
+  { id = "icons", title = "Icons and supporting text", function = "IconsTextFieldSample", note = "A leading icon, a clear button and a hint below." },
+  { id = "error", title = "Error state", function = "ErrorTextFieldSample", note = "isError turns the field red; say how to fix it." },
+  { id = "counter", title = "Character counter", function = "CounterTextFieldSample", note = "Cap the length and show the count in supportingText." },
+  { id = "multiline", title = "Multi-line", function = "MultiLineTextFieldSample", note = "Grows from three to five lines, then scrolls." },
+]
+
+[[components]]
+id = "secure-input"
+title = "Password and code fields"
+summary = "Hide or restrict what is typed"
+purpose = "Secret or structured input needs a visual transformation, a matching keyboard or an input filter. A password field also lets people reveal what they typed."
+when = [
+  "Passwords: PasswordVisualTransformation with a show/hide toggle in the trailing icon.",
+  "One-time codes: a numeric keyboard and a filter that accepts digits only.",
+]
+avoid = [
+  "A password field without a visibility toggle: typos are hard to fix on a phone.",
+  "Filtering input silently without supporting text that explains the format.",
+]
+docs = "https://developer.android.com/develop/ui/compose/text/user-input"
+file = "TextFields.kt"
+variants = [
+  { id = "password", title = "Password", function = "PasswordTextFieldSample", note = "The eye icon swaps the visual transformation." },
+  { id = "code", title = "Verification code", function = "CodeTextFieldSample", note = "Digits only, six at most, numeric keyboard." },
+]
+
+[[components]]
+id = "search-bar"
+title = "Search bar"
+summary = "Find content by typing"
+purpose = "A search bar is an always visible field for searching a list or an app. The Material 3 SearchBar and DockedSearchBar expand to show suggestions or results; a styled field is a lighter alternative."
+when = [
+  "DockedSearchBar on tablets and desktop-size windows; SearchBar on phones, where it fills the screen when expanded.",
+  "A styled TextField with a search icon when results appear in the list below the field.",
+]
+avoid = [
+  "Hiding search behind an icon when search is the main way people use the screen.",
+  "Searching on every key press without debouncing when each query hits the network.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/search-bar"
+file = "TextFields.kt"
+variants = [
+  { id = "docked", title = "Docked search bar", function = "DockedSearchBarSample", note = "Collapsed bar; suggestions drop down below it." },
+  { id = "field", title = "Search field", function = "SearchFieldSample", note = "A rounded TextField for filtering the list below." },
+]
+
+[[components]]
+id = "dropdown-field"
+title = "Exposed dropdown menu"
+summary = "Pick one value from a short list"
+purpose = "An exposed dropdown menu is a read-only text field that opens a menu of options. It shows the current choice and takes little space."
+when = [
+  "Choosing one of four to ten options in a form (country, category).",
+  "When radio buttons would take too much room.",
+]
+avoid = [
+  "Two or three options: segmented buttons or radio buttons show them all at once.",
+  "Long lists with no search: people have to scroll; use a dialog or a screen instead.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/exposed-dropdown-menu"
+file = "TextFields.kt"
+variants = [
+  { id = "closed", title = "Closed", function = "ExposedDropdownSample", note = "Anchor the field with menuAnchor; the menu opens on tap." },
+]

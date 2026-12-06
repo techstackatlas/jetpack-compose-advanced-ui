@@ -1,0 +1,112 @@
+{
+ "checkbox/basic": {
+  "type": "checkbox",
+  "checked": true
+ },
+ "checkbox/labeled": {
+  "type": "checkbox",
+  "checked": false,
+  "label": "I accept the terms of service",
+  "padding": [
+   8,
+   0
+  ]
+ },
+ "radio-button/group": {
+  "type": "radio_group",
+  "options": [
+   "Standard (3-5 days)",
+   "Express (1-2 days)",
+   "Pick up in store"
+  ],
+  "selected": "Standard (3-5 days)",
+  "padding": [
+   8,
+   0
+  ]
+ },
+ "switch/basic": {
+  "type": "row",
+  "fill": true,
+  "justify": "spaceBetween",
+  "crossAlign": "center",
+  "children": [
+   {
+    "type": "text",
+    "text": "Push notifications"
+   },
+   {
+    "type": "switch",
+    "checked": true
+   }
+  ]
+ },
+ "switch/icon": {
+  "type": "switch",
+  "checked": true,
+  "thumbIcon": true
+ },
+ "slider/continuous": {
+  "type": "column",
+  "state": {
+   "volume": 60
+  },
+  "fill": true,
+  "crossAlign": "stretch",
+  "children": [
+   {
+    "type": "text",
+    "text": "Volume {volume}%"
+   },
+   {
+    "type": "slider",
+    "bind": "volume",
+    "min": 0,
+    "max": 100
+   }
+  ]
+ },
+ "slider/stepped": {
+  "type": "column",
+  "state": {
+   "size": 14
+  },
+  "fill": true,
+  "crossAlign": "stretch",
+  "children": [
+   {
+    "type": "text",
+    "text": "Text size {size} sp"
+   },
+   {
+    "type": "slider",
+    "bind": "size",
+    "min": 12,
+    "max": 24,
+    "steps": 5
+   }
+  ]
+ },
+ "slider/range": {
+  "type": "column",
+  "state": {
+   "low": 20,
+   "high": 80
+  },
+  "fill": true,
+  "crossAlign": "stretch",
+  "children": [
+   {
+    "type": "text",
+    "text": "Price: ${low} - ${high}"
+   },
+   {
+    "type": "range_slider",
+    "bindStart": "low",
+    "bindEnd": "high",
+    "min": 0,
+    "max": 100
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+title = "Settings screen"
+icon = "tune"
+order = 20
+level = "Intermediate"
+summary = "A scrolling settings screen with sections, switches, a slider and links, built from small reusable rows"
+file = "SettingsScreen.kt"
+function = "SettingsScreen"
+learn = [
+  "Build a screen from a Scaffold, a TopAppBar and a LazyColumn.",
+  "Make small row composables (SwitchRow, LinkRow) and reuse them.",
+  "Connect the app bar's scroll behaviour with Modifier.nestedScroll.",
+  "Pass the Scaffold's padding to the list so nothing hides under the bar.",
+]
+uses = ["Scaffold", "TopAppBar", "LazyColumn", "ListItem", "Switch", "Slider", "HorizontalDivider"]
+steps = [
+  "Start with a Scaffold and a TopAppBar with a back button.",
+  "Add a LazyColumn that uses the Scaffold's padding as contentPadding.",
+  "Write SectionTitle, SwitchRow and LinkRow.",
+  "Fill the General, Reading and Data sections with rows.",
+  "Keep each setting in rememberSaveable state (in a real app: a ViewModel and DataStore).",
+  "Add the pinned scroll behaviour so the bar changes colour when the list scrolls.",
+]

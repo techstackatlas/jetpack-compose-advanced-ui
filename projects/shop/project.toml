@@ -1,0 +1,22 @@
+title = "Shop home with cart"
+icon = "shopping_bag"
+order = 30
+level = "Advanced"
+summary = "A product grid with category filters and a cart badge that counts what you add"
+file = "ShopScreen.kt"
+function = "ShopScreen"
+learn = [
+  "Lay out an adaptive grid with LazyVerticalGrid and GridCells.Adaptive.",
+  "Put a full-width row (the filters) inside a grid with GridItemSpan.",
+  "Filter a list from state and give items stable keys.",
+  "Show a count on an icon with BadgedBox.",
+]
+uses = ["Scaffold", "CenterAlignedTopAppBar", "LazyVerticalGrid", "LazyRow", "FilterChip", "Card", "BadgedBox", "FilledTonalIconButton"]
+steps = [
+  "Model a Product and a short list of them.",
+  "Add the Scaffold with a centred app bar and a cart icon in a BadgedBox.",
+  "Create the LazyVerticalGrid with adaptive 150 dp columns.",
+  "Add the filter chips as a full-span first item.",
+  "Write ProductCard: a coloured picture area, name, price and an add button.",
+  "Wire the add button to the cart count and the chips to the filter.",
+]
