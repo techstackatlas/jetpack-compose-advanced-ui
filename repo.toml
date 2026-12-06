@@ -3,6 +3,6 @@
 name = "jetpack-compose-advanced-ui"
 url = "https://github.com/techstackatlas/jetpack-compose-advanced-ui"
 branch = "main"
-public = false
+public = true
 app_name = "Learn Kotlin App Development"
 play_url = "https://play.google.com/store/apps/details?id=com.androidappdevelopment.learnandroidstudio"
